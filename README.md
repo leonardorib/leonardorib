@@ -1,45 +1,39 @@
-## Hey there! I'm Leonardo :brazil:
+# Leonardo Ribeiro
 
-### About me
+Senior full-stack engineer with 5+ years of professional experience. I've worked for companies in the US :us: and Canada :canada:, remotely from Brazil :brazil:. My main stack is **Node.js**, **Laravel/PHP**, **React Native** and **TypeScript**. I've also used Swift and Kotlin, and **I pick up whatever language a project needs**.
 
-I'm a software engineer with experience in both back-end and front-end, developing and deploying web and mobile applications and using primarily **Javascript/Typescript**, **Node.js**, **React**, **React Native** and **Next**. I also have some experience with **PHP/Laravel**.
+## Work
 
-I have developed applications for clients from different sectors, working with features such as notifications, in-app purchases, geolocation, animations, Firebase, analytics, etc.
+**[HiNote](https://hinote.com/pages/hinote-life)** · Software Engineer → Senior Software Engineer (Full-Stack) · 2024 – present\
+HiNote Life (formerly fit52), Carrie Underwood's fitness app. I work on the React Native app, the Laravel backend and the HiNote Shopify store.
 
-Lifelong learner and passionate about technology. Daily trying out new things.
+**[ScrumLaunch](https://www.scrumlaunch.com/)** · Full-Stack Developer · 2022 – 2023\
+Built web and mobile apps for US startups: [NuBrakes](https://nubrakes.com/) (Node.js, NestJS, Next.js, GraphQL) and [Matchday](https://www.playmatchday.com/) (React Native).
 
-If you want to know what I've been doing for fun or studying purposes, check out my pinned repositories. I promise you will find friendly README's. :wink: :grin:
+**Earlier** · 2021 – 2022\
+Full-stack roles at two Brazilian companies, [HubLocal](https://hublocal.com.br/) and [Startapp One](https://www.linkedin.com/company/startappone/), building web and mobile apps with TypeScript, Node.js and React Native.
 
-### My stack
+The code from these jobs is private. My full history is on [LinkedIn](https://www.linkedin.com/in/leonardorib/).
 
-![JavaScript](https://img.shields.io/badge/-JavaScript-333333?style=for-the-badge&logo=javascript) ![TypeScript](https://img.shields.io/badge/-TypeScript-333333?style=for-the-badge&logo=typescript) ![HTML5](https://img.shields.io/badge/-HTML5-333333?style=for-the-badge&logo=HTML5) ![CSS](https://img.shields.io/badge/-CSS-333333?style=for-the-badge&logo=CSS3&logoColor=1572B6)
+## Personal projects
 
+**[VeroClip](https://github.com/leonardorib/veroclip)** · open source\
+A desktop app that uses AI to turn long videos into short vertical clips. TypeScript, Electron.
 
-![Node.js](https://img.shields.io/badge/-Node.js-333333?style=for-the-badge&logo=node.js) ![Next](https://img.shields.io/badge/-Next-333333?style=for-the-badge&logo=next.js) ![React](https://img.shields.io/badge/-React-333333?style=for-the-badge&logo=react) ![React Native](https://img.shields.io/badge/-React%20Native-333333?style=for-the-badge&logo=react) 
+**[No Pain No Scroll](https://nopainnoscroll.com/)** · closed source · [App Store](https://apps.apple.com/app/no-pain-no-scroll/id6762099699) · [Google Play](https://play.google.com/store/apps/details?id=com.npns.nopainnoscroll)\
+A screen-time app that locks the apps you choose until you earn minutes with exercise, counted by the phone's camera. Native iOS (Swift) and Android (Kotlin).
 
-![PHP](https://img.shields.io/badge/-PHP-333333?style=for-the-badge&logo=php) ![Laravel](https://img.shields.io/badge/-Laravel-333333?style=for-the-badge&logo=laravel)
+**[Arduino AC Dimmer](https://github.com/leonardorib/arduino-ac-dimmer)** · open source\
+Non-blocking AC dimmer control with an Arduino. C++.
 
-![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-333333?style=for-the-badge&logo=postgresql) ![MongoDB](https://img.shields.io/badge/-MongoDB-333333?style=for-the-badge&logo=mongodb) ![Redis](https://img.shields.io/badge/-Redis-333333?style=for-the-badge&logo=redis)
+## Open source
 
+I've sent small fixes and features to open source tools I use, like [Beekeeper Studio](https://github.com/beekeeper-studio/beekeeper-studio/pull/5197) and [react-native-healthkit](https://github.com/kingstinct/react-native-healthkit/pulls?q=is%3Apr+author%3Aleonardorib+is%3Amerged).
 
-<br/>
+## Stack
 
-<a href="https://github.com/leonardorib">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=leonardorib&theme=graywhite&layout=compact" />
-</a>
+TypeScript, PHP, Laravel, Node.js, NestJS · React Native, Expo, React, Next.js · Shopify, PostgreSQL, MySQL · Swift, SwiftUI, Kotlin, Jetpack Compose · Redis, AWS, Firebase
 
-<br/>
+## Contact
 
-### Get in touch
-<div>
-<a href="https://www.linkedin.com/in/leonardorib/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-leonardorib-blue?style=for-the-badge&logo=linkedin&labelColor=333333"></a> &nbsp <a href="mailto:leonardo.rib@hotmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-leonardo.rib@hotmail.com-blue?style=for-the-badge&logo=microsoft-outlook&labelColor=333333"></a></div>
-
-#### Words of wisdom
-
-> &nbsp;
-> A life without programming is not worth living
->
-> <p> &nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp   Socrates (399, BC)</p>
-> Trust me, he said it. :grin:
->
-> &nbsp;
+[LinkedIn](https://www.linkedin.com/in/leonardorib/) · [leonardo.rib@hotmail.com](mailto:leonardo.rib@hotmail.com)
